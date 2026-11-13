@@ -1,0 +1,22 @@
+{
+  "name": "openses",
+  "version": "1.0.0",
+  "description": "Your shared inbox, sending, delivery status, contacts and sequences on your own Amazon SES, with guidance for answering mail and confirming before anything is sent.",
+  "author": {
+    "name": "OpenSES",
+    "url": "https://openses.email"
+  },
+  "homepage": "https://openses.email",
+  "privacyPolicyUrl": "https://openses.email/privacy",
+  "repository": "https://github.com/openses-email/plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "inbox",
+    "amazon-ses",
+    "mcp",
+    "deliverability",
+    "contacts"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

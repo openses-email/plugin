@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openses": {
+      "type": "http",
+      "url": "https://api.openses.email/mcp"
+    }
+  }
+}

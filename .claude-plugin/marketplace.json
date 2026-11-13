@@ -1,0 +1,18 @@
+{
+  "name": "openses",
+  "owner": {
+    "name": "OpenSES",
+    "url": "https://openses.email"
+  },
+  "metadata": {
+    "description": "OpenSES email for Claude: shared inbox, sending, delivery status and contacts on your own Amazon SES."
+  },
+  "plugins": [
+    {
+      "name": "openses",
+      "source": "./",
+      "description": "Your shared inbox, sending, delivery status, contacts and sequences on your own Amazon SES.",
+      "category": "productivity"
+    }
+  ]
+}
