@@ -1,6 +1,6 @@
 # OpenSES for Claude
 
-Bring your [OpenSES](https://openses.email) email into Claude: the shared inbox, sending, delivery status, contacts, sequences and templates, all running on your own Amazon SES.
+Bring your [OpenSES](https://openses.email) email into Claude: the shared inbox, sending, delivery status, contacts, automations and templates, all running on your own Amazon SES.
 
 This plugin bundles three things:
 
@@ -41,7 +41,7 @@ Self-hosting OpenSES? Change the URL in `.mcp.json` to your own API URL followed
 | Sending | `emails_send`, `emails_search`, `emails_get`, `emails_cancel` |
 | Deliverability | `account_health`, `domains_status`, `suppressions_list`, `suppressions_add`, `suppressions_remove` |
 | Contacts | `contacts_search`, `contacts_upsert`, `contacts_unsubscribe`, `contacts_delete`, `topics_list` |
-| Marketing | `sequences_list`, `sequences_enroll`, `sequences_stop`, `templates_list`, `templates_get`, `templates_upsert`, `broadcasts_list` |
+| Marketing | `automations_list`, `automations_enroll`, `automations_stop`, `templates_list`, `templates_get`, `templates_upsert`, `campaigns_list` |
 
 Tools that send email reach real people; Claude asks before sending. A read-only connection gets only the read tools. Revoke a connection any time under **API & MCP** in the dashboard.
 

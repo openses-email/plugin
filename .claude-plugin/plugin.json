@@ -2,7 +2,7 @@
   "name": "openses",
   "displayName": "OpenSES",
   "version": "1.0.0",
-  "description": "Your shared inbox, sending, delivery status, contacts and sequences on your own Amazon SES, with guidance for answering mail and confirming before anything is sent.",
+  "description": "Your shared inbox, sending, delivery status, contacts and automations on your own Amazon SES, with guidance for answering mail and confirming before anything is sent.",
   "author": {
     "name": "OpenSES",
     "url": "https://openses.email"

@@ -11,7 +11,7 @@
     {
       "name": "openses",
       "source": "./",
-      "description": "Your shared inbox, sending, delivery status, contacts and sequences on your own Amazon SES.",
+      "description": "Your shared inbox, sending, delivery status, contacts and automations on your own Amazon SES.",
       "category": "productivity"
     }
   ]
