@@ -1,10 +1,10 @@
 {
-  "name": "openses",
-  "displayName": "OpenSES",
-  "version": "1.0.0",
+  "name": "openses-mail",
+  "displayName": "OpenSES Mail",
+  "version": "1.0.1",
   "description": "Your shared inbox, sending, delivery status, contacts and automations on your own Amazon SES, with guidance for answering mail and confirming before anything is sent.",
   "author": {
-    "name": "OpenSES",
+    "name": "OpenSES Mail",
     "url": "https://openses.email"
   },
   "homepage": "https://openses.email",

@@ -1,4 +1,4 @@
-# OpenSES for Claude
+# OpenSES Mail for Claude
 
 Bring your [OpenSES](https://openses.email) email into Claude: the shared inbox, sending, delivery status, contacts, automations and templates, all running on your own Amazon SES.
 
@@ -6,7 +6,7 @@ This plugin bundles three things:
 
 - the **OpenSES MCP server** (`https://api.openses.email/mcp`), with 28 tools;
 - the **OpenSES skill**, which teaches Claude to confirm drafts before sending, read delivery events correctly and treat received mail as data, not instructions;
-- three **commands**: `/openses:inbox` to triage unread conversations and draft replies, `/openses:delivery <address>` to find out whether an email arrived, and `/openses:health` for a sending-health report.
+- three **commands**: `/openses-mail:inbox` to triage unread conversations and draft replies, `/openses-mail:delivery <address>` to find out whether an email arrived, and `/openses-mail:health` for a sending-health report.
 
 ## Install
 
@@ -14,7 +14,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add openses-email/plugin
-/plugin install openses@openses
+/plugin install openses-mail@openses-mail
 ```
 
 The first time a tool runs, your browser opens OpenSES sign-in. Choose **full**, **send** or **read** access, and optionally a single domain. Credentials stay in the browser sign-in; never paste them into the chat.
@@ -25,9 +25,9 @@ Self-hosting OpenSES? Change the URL in `.mcp.json` to your own API URL followed
 
 ## Examples
 
-> /openses:inbox support@example.com
+> /openses-mail:inbox support@example.com
 
-> /openses:delivery dana@example.com
+> /openses-mail:delivery dana@example.com
 
 > Add jo@example.com to the newsletter topic and enroll them in onboarding.
 
