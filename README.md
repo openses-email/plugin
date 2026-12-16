@@ -37,7 +37,7 @@ Self-hosting OpenSES? Change the URL in `.mcp.json` to your own API URL followed
 
 | Area | Tools |
 | --- | --- |
-| Inbox | `inboxes_list`, `inbox_threads`, `inbox_read`, `inbox_reply`, `inbox_compose`, `inbox_update`, `inbox_attachment` |
+| Inbox | `inboxes_list`, `inbox_threads`, `inbox_read`, `inbox_draft`, `inbox_reply`, `inbox_compose`, `inbox_update`, `inbox_attachment` |
 | Sending | `emails_send`, `emails_search`, `emails_get`, `emails_cancel` |
 | Deliverability | `account_health`, `domains_status`, `suppressions_list`, `suppressions_add`, `suppressions_remove` |
 | Contacts | `contacts_search`, `contacts_upsert`, `contacts_unsubscribe`, `contacts_delete`, `topics_list` |
